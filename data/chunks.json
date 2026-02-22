@@ -1,0 +1,146 @@
+[
+  {
+    "text": "Virat Kohli is a cricket player from India. Role: Batsman. Batting style: Right Handed Bat. Bowling style: Right-arm medium. Born on 1988-11-05T00:00:00 in Delhi.",
+    "source": "player_profile_Virat Kohli"
+  },
+  {
+    "text": "Virat Kohli TEST batting stats: Matches: 123, Innings: 11, Runs: 84, Highest Score: 254, Average: 0.0, Strike Rate: 0.0, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Virat Kohli_test"
+  },
+  {
+    "text": "Virat Kohli ODI batting stats: Matches: 296, Innings: 50, Runs: 680, Highest Score: 183, Average: 136.0, Strike Rate: 132.4, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Virat Kohli_odi"
+  },
+  {
+    "text": "Virat Kohli T20I batting stats: Matches: 125, Innings: 13, Runs: 204, Highest Score: 122, Average: 51.0, Strike Rate: 38.0, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Virat Kohli_t20i"
+  },
+  {
+    "text": "Virat Kohli IPL batting stats: Matches: 252, Innings: 26, Runs: 368, Highest Score: 113, Average: 92.0, Strike Rate: 62.75, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Virat Kohli_ipl"
+  },
+  {
+    "text": "Virat Kohli T20 batting stats: Matches: N/A, Innings: N/A, Runs: N/A, Highest Score: N/A, Average: N/A, Strike Rate: N/A, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Virat Kohli_t20"
+  },
+  {
+    "text": "MS Dhoni is a cricket player from India. Role: WK-Batsman. Batting style: Right Handed Bat. Bowling style: Right-arm medium. Born on 1981-07-07T00:00:00 in Ranchi, Bihar (now Jharkhand).",
+    "source": "player_profile_MS Dhoni"
+  },
+  {
+    "text": "MS Dhoni ODI batting stats: Matches: 350, Innings: 2, Runs: 31, Highest Score: 183, Average: 31.0, Strike Rate: 36.0, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_MS Dhoni_odi"
+  },
+  {
+    "text": "MS Dhoni T20I batting stats: Matches: 98, Innings: -, Runs: -, Highest Score: 56, Average: 37.6, Strike Rate: 126.13, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_MS Dhoni_t20i"
+  },
+  {
+    "text": "MS Dhoni TEST batting stats: Matches: 90, Innings: 7, Runs: 67, Highest Score: 224, Average: 0.0, Strike Rate: 0.0, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_MS Dhoni_test"
+  },
+  {
+    "text": "MS Dhoni IPL batting stats: Matches: 264, Innings: -, Runs: -, Highest Score: 84, Average: -, Strike Rate: -, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_MS Dhoni_ipl"
+  },
+  {
+    "text": "MS Dhoni T20 batting stats: Matches: N/A, Innings: N/A, Runs: N/A, Highest Score: N/A, Average: N/A, Strike Rate: N/A, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_MS Dhoni_t20"
+  },
+  {
+    "text": "Rohit Sharma is a cricket player from India. Role: Batsman. Batting style: Right Handed Bat. Bowling style: Right-arm offbreak. Born on 1987-04-30T00:00:00 in Nagpur, Maharashtra.",
+    "source": "player_profile_Rohit Sharma"
+  },
+  {
+    "text": "Rohit Sharma ODI batting stats: Matches: 267, Innings: 40, Runs: 533, Highest Score: 264, Average: 59.22, Strike Rate: 67.78, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Rohit Sharma_odi"
+  },
+  {
+    "text": "Rohit Sharma T20I batting stats: Matches: 159, Innings: 9, Runs: 113, Highest Score: 121, Average: 113.0, Strike Rate: 68.0, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Rohit Sharma_t20i"
+  },
+  {
+    "text": "Rohit Sharma IPL batting stats: Matches: 257, Innings: 32, Runs: 453, Highest Score: 109, Average: 30.2, Strike Rate: 22.6, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Rohit Sharma_ipl"
+  },
+  {
+    "text": "Rohit Sharma TEST batting stats: Matches: 67, Innings: 116, Runs: 4302, Highest Score: 212, Average: 112.0, Strike Rate: 191.5, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Rohit Sharma_test"
+  },
+  {
+    "text": "Rohit Sharma T20 batting stats: Matches: N/A, Innings: N/A, Runs: N/A, Highest Score: N/A, Average: N/A, Strike Rate: N/A, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Rohit Sharma_t20"
+  },
+  {
+    "text": "Sachin Tendulkar is a cricket player from India. Role: Batsman. Batting style: Right Handed Bat. Bowling style: Right-arm legbreak. Born on 1973-04-24T00:00:00 in Bombay (now Mumbai), Maharashtra.",
+    "source": "player_profile_Sachin Tendulkar"
+  },
+  {
+    "text": "Sachin Tendulkar ODI batting stats: Matches: 463, Innings: 270, Runs: 6850, Highest Score: 200, Average: 44.48, Strike Rate: 52.3, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sachin Tendulkar_odi"
+  },
+  {
+    "text": "Sachin Tendulkar T20I batting stats: Matches: 1, Innings: 1, Runs: 12, Highest Score: 10, Average: 12.0, Strike Rate: 15.0, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sachin Tendulkar_t20i"
+  },
+  {
+    "text": "Sachin Tendulkar IPL batting stats: Matches: 78, Innings: 4, Runs: 58, Highest Score: 100, Average: 0.0, Strike Rate: 0.0, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sachin Tendulkar_ipl"
+  },
+  {
+    "text": "Sachin Tendulkar TEST batting stats: Matches: 200, Innings: 329, Runs: 15921, Highest Score: 248, Average: 54.17, Strike Rate: 92.17, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sachin Tendulkar_test"
+  },
+  {
+    "text": "Sachin Tendulkar T20 batting stats: Matches: N/A, Innings: N/A, Runs: N/A, Highest Score: N/A, Average: N/A, Strike Rate: N/A, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sachin Tendulkar_t20"
+  },
+  {
+    "text": "Jasprit Bumrah is a cricket player from India. Role: Bowler. Batting style: Right Handed Bat. Bowling style: Right-arm fast. Born on 1993-12-06T00:00:00 in Ahmedabad.",
+    "source": "player_profile_Jasprit Bumrah"
+  },
+  {
+    "text": "Jasprit Bumrah ODI batting stats: Matches: 89, Innings: 88, Runs: 3509, Highest Score: 16, Average: 23.55, Strike Rate: 30.74, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Jasprit Bumrah_odi"
+  },
+  {
+    "text": "Jasprit Bumrah T20I batting stats: Matches: 70, Innings: 69, Runs: 1579, Highest Score: 7, Average: 17.74, Strike Rate: 16.96, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Jasprit Bumrah_t20i"
+  },
+  {
+    "text": "Jasprit Bumrah IPL batting stats: Matches: 133, Innings: 133, Runs: 3716, Highest Score: 16, Average: 22.52, Strike Rate: 18.5, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Jasprit Bumrah_ipl"
+  },
+  {
+    "text": "Jasprit Bumrah TEST batting stats: Matches: 45, Innings: 69, Runs: 332, Highest Score: 34, Average: 19.4, Strike Rate: 42.1, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Jasprit Bumrah_test"
+  },
+  {
+    "text": "Jasprit Bumrah T20 batting stats: Matches: N/A, Innings: N/A, Runs: N/A, Highest Score: N/A, Average: N/A, Strike Rate: N/A, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Jasprit Bumrah_t20"
+  },
+  {
+    "text": "Sourav Ganguly is a cricket player from India. Role: Batsman. Batting style: Left Handed Bat. Bowling style: Right-arm medium. Born on 1972-07-08T00:00:00 in Calcutta (now Kolkata), Bengal.",
+    "source": "player_profile_Sourav Ganguly"
+  },
+  {
+    "text": "Sourav Ganguly ODI batting stats: Matches: 311, Innings: 300, Runs: 11363, Highest Score: 183, Average: 38.49, Strike Rate: 45.61, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sourav Ganguly_odi"
+  },
+  {
+    "text": "Sourav Ganguly IPL batting stats: Matches: 59, Innings: 20, Runs: 363, Highest Score: 91, Average: 36.3, Strike Rate: 27.6, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sourav Ganguly_ipl"
+  },
+  {
+    "text": "Sourav Ganguly TEST batting stats: Matches: 113, Innings: 188, Runs: 7212, Highest Score: 239, Average: 42.18, Strike Rate: 51.26, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sourav Ganguly_test"
+  },
+  {
+    "text": "Sourav Ganguly T20 batting stats: Matches: N/A, Innings: N/A, Runs: N/A, Highest Score: N/A, Average: N/A, Strike Rate: N/A, 100s: N/A, 50s: N/A.",
+    "source": "player_stats_Sourav Ganguly_t20"
+  },
+  {
+    "text": "Match: England U19 vs India U19, Final, ICC Under 19 World Cup 2026. Teams: England U19, India U19. Result: India U19 won by 100 runs. Date: 2026-02-06. Venue: Harare Sports Club, Harare.",
+    "source": "match_4ffd7b6f-5f04-4045-b1ee-973c0ebfae7b"
+  }
+]

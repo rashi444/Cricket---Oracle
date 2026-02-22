@@ -1,0 +1,7131 @@
+{
+  "Virat Kohli": {
+    "id": "c61d247d-7f77-452c-b495-2813a9cd0ac4",
+    "name": "Virat Kohli",
+    "dateOfBirth": "1988-11-05T00:00:00",
+    "role": "Batsman",
+    "battingStyle": "Right Handed Bat",
+    "bowlingStyle": "Right-arm medium",
+    "placeOfBirth": "Delhi",
+    "country": "India",
+    "playerImg": "https://h.cricapi.com/img/players/c61d247d-7f77-452c-b495-2813a9cd0ac4.jpg",
+    "stats": [
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "123"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "210"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "no",
+        "value": "13"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "9230"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "hs",
+        "value": "254"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "46.85"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "bf",
+        "value": "16608"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "55.58"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "100s",
+        "value": "30"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "200s",
+        "value": "7"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "50s",
+        "value": "31"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "4s",
+        "value": "1027"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "6s",
+        "value": "30"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "296"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "284"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "no",
+        "value": "44"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "13911"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "hs",
+        "value": "183"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "57.96"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "bf",
+        "value": "14874"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "93.53"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "100s",
+        "value": "50"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "50s",
+        "value": "72"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "4s",
+        "value": "1303"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "6s",
+        "value": "152"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "125"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "117"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "no",
+        "value": "31"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "4188"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "hs",
+        "value": "122"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "48.7"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "bf",
+        "value": "3056"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "137.04"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "100s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "50s",
+        "value": "38"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "4s",
+        "value": "369"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "6s",
+        "value": "124"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "252"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "244"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "no",
+        "value": "37"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "8004"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "hs",
+        "value": "113"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "38.67"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "bf",
+        "value": "6065"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "131.97"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "100s",
+        "value": "8"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "50s",
+        "value": "55"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "4s",
+        "value": "705"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "6s",
+        "value": "272"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "123"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "11"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "b",
+        "value": "175"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "84"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "wkts",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbi",
+        "value": "0/0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbm",
+        "value": "0/0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "econ",
+        "value": "2.88"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "0.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "0.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "296"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "50"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "b",
+        "value": "662"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "680"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "wkts",
+        "value": "5"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbi",
+        "value": "1/13"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbm",
+        "value": "1/13"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "econ",
+        "value": "6.16"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "136.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "132.4"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "125"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "13"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "b",
+        "value": "152"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "204"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "wkts",
+        "value": "4"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbi",
+        "value": "1/13"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbm",
+        "value": "1/13"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "econ",
+        "value": "8.05"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "51.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "38.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "252"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "26"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "b",
+        "value": "251"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "368"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "wkts",
+        "value": "4"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbi",
+        "value": "2/25"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbm",
+        "value": "2/25"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "econ",
+        "value": "8.8"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "92.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "62.75"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 123 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 210 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 9230 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " bf ",
+        "value": " 16608 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " hs ",
+        "value": " 254 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 46.85 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 55.58 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " no ",
+        "value": " 13 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 4s ",
+        "value": " 1027 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 6s ",
+        "value": " 30 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 50 ",
+        "value": " 31 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 100 ",
+        "value": " 30 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 200 ",
+        "value": " 7 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 303 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 291 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 14181 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " bf ",
+        "value": " 15200 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " hs ",
+        "value": " 183 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 57.65 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 93.30 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " no ",
+        "value": " 45 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 4s ",
+        "value": " 1325 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 6s ",
+        "value": " 153 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 50 ",
+        "value": " 74 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 100 ",
+        "value": " 51 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 125 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 117 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 4188 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " bf ",
+        "value": " 3056 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " hs ",
+        "value": " 122 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 48.7 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 137.05 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " no ",
+        "value": " 31 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 4s ",
+        "value": " 369 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 6s ",
+        "value": " 124 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 50 ",
+        "value": " 38 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 100 ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 267 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 259 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 8661 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " bf ",
+        "value": " 6519 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " hs ",
+        "value": " 113 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 39.55 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 132.86 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " no ",
+        "value": " 40 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 4s ",
+        "value": " 771 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 6s ",
+        "value": " 291 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 50 ",
+        "value": " 63 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 100 ",
+        "value": " 8 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 123 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 11 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " b ",
+        "value": " 175 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 84 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " wkts ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " econ ",
+        "value": " 2.88 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbi ",
+        "value": " 0/0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbm ",
+        "value": " 0/0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 303 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 50 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " b ",
+        "value": " 662 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 680 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " wkts ",
+        "value": " 5 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 136.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " econ ",
+        "value": " 6.16 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 132.4 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbi ",
+        "value": " 1/13 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbm ",
+        "value": " 1/13 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 125 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 13 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " b ",
+        "value": " 152 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 204 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " wkts ",
+        "value": " 4 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 51.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " econ ",
+        "value": " 8.05 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 38.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbi ",
+        "value": " 1/13 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbm ",
+        "value": " 1/13 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 267 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 26 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " b ",
+        "value": " 251 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 368 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " wkts ",
+        "value": " 4 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 92.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " econ ",
+        "value": " 8.8 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 62.75 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbi ",
+        "value": " 2/25 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbm ",
+        "value": " 2/25 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 10w ",
+        "value": " 0 "
+      }
+    ]
+  },
+  "MS Dhoni": {
+    "id": "b6e7aa41-b0bb-4b0f-8f59-59f729283be5",
+    "name": "MS Dhoni",
+    "dateOfBirth": "1981-07-07T00:00:00",
+    "role": "WK-Batsman",
+    "battingStyle": "Right Handed Bat",
+    "bowlingStyle": "Right-arm medium",
+    "placeOfBirth": "Ranchi, Bihar (now Jharkhand)",
+    "country": "India",
+    "playerImg": "https://h.cricapi.com/img/players/b6e7aa41-b0bb-4b0f-8f59-59f729283be5.jpg",
+    "stats": [
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "4s",
+        "value": "826"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "6s",
+        "value": "229"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "98"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "85"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "no",
+        "value": "42"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "50s",
+        "value": "73"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "100s",
+        "value": "10"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "87.56"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "bf",
+        "value": "12303"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "50.58"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "hs",
+        "value": "183"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "10773"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "no",
+        "value": "84"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "297"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "350"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "6s",
+        "value": "78"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "4s",
+        "value": "544"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "50s",
+        "value": "33"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "200s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "100s",
+        "value": "6"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "59.12"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "bf",
+        "value": "8248"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "38.09"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "hs",
+        "value": "224"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "4876"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "no",
+        "value": "16"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "144"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "90"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "1617"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "b",
+        "value": "96"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "67"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "wkts",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbi",
+        "value": "0/1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbm",
+        "value": "0/1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "econ",
+        "value": "4.19"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "0.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "0.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "350"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "2"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "b",
+        "value": "36"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "31"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "wkts",
+        "value": "1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbi",
+        "value": "1/14"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbm",
+        "value": "1/14"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "econ",
+        "value": "5.17"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "31.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "36.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "98"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "b",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "wkts",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbi",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbm",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "econ",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "-"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "hs",
+        "value": "56"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "37.6"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "bf",
+        "value": "1282"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "126.13"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "50s",
+        "value": "2"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "4s",
+        "value": "116"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "6s",
+        "value": "52"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "264"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "229"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "no",
+        "value": "95"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "5243"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "hs",
+        "value": "84"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "39.13"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "bf",
+        "value": "3812"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "137.54"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "50s",
+        "value": "24"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "4s",
+        "value": "363"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "6s",
+        "value": "252"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "90"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "7"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "5w",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "10w",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "264"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "b",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "wkts",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbi",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbm",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "econ",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "5w",
+        "value": "-"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "10w",
+        "value": "-"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 90 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 144 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 4876 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " bf ",
+        "value": " 8248 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " hs ",
+        "value": " 224 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 38.09 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 59.12 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " no ",
+        "value": " 16 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 4s ",
+        "value": " 544 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 6s ",
+        "value": " 78 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 50 ",
+        "value": " 33 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 100 ",
+        "value": " 6 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 200 ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 350 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 297 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 10773 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " bf ",
+        "value": " 12303 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " hs ",
+        "value": " 183 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 50.58 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 87.57 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " no ",
+        "value": " 84 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 4s ",
+        "value": " 826 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 6s ",
+        "value": " 229 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 50 ",
+        "value": " 73 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 100 ",
+        "value": " 10 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 98 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 85 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 1617 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " bf ",
+        "value": " 1282 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " hs ",
+        "value": " 56 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 37.6 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 126.14 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " no ",
+        "value": " 42 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 4s ",
+        "value": " 116 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 6s ",
+        "value": " 52 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 50 ",
+        "value": " 2 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 278 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 242 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 5439 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " bf ",
+        "value": " 3957 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " hs ",
+        "value": " 84 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 38.3 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 137.46 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " no ",
+        "value": " 100 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 4s ",
+        "value": " 375 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 6s ",
+        "value": " 264 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 50 ",
+        "value": " 24 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 90 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 7 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " b ",
+        "value": " 96 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 67 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " wkts ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " econ ",
+        "value": " 4.19 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbi ",
+        "value": " 0/1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbm ",
+        "value": " 0/1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 350 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 2 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " b ",
+        "value": " 36 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 31 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " wkts ",
+        "value": " 1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 31.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " econ ",
+        "value": " 5.17 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 36.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbi ",
+        "value": " 1/14 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbm ",
+        "value": " 1/14 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 98 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " b ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " wkts ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " econ ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbi ",
+        "value": " -/- "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbm ",
+        "value": " -/- "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 278 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " b ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " wkts ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " econ ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbi ",
+        "value": " -/- "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbm ",
+        "value": " -/- "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 10w ",
+        "value": " 0 "
+      }
+    ]
+  },
+  "Rohit Sharma": {
+    "id": "03bda674-3916-4d64-952e-00a6c19c01e1",
+    "name": "Rohit Sharma",
+    "description": "",
+    "dateOfBirth": "1987-04-30T00:00:00",
+    "role": "Batsman",
+    "battingStyle": "Right Handed Bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "placeOfBirth": "Nagpur, Maharashtra",
+    "country": "India",
+    "playerImg": "https://h.cricapi.com/img/players/03bda674-3916-4d64-952e-00a6c19c01e1.jpg",
+    "stats": [
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "4s",
+        "value": "1023"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "6s",
+        "value": "338"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "159"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "151"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "no",
+        "value": "16"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "4231"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "hs",
+        "value": "121"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "31.34"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "bf",
+        "value": "3003"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "140.89"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "100s",
+        "value": "5"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "50s",
+        "value": "32"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "4s",
+        "value": "383"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "6s",
+        "value": "205"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "257"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "252"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "no",
+        "value": "29"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "6628"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "hs",
+        "value": "109"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "29.72"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "bf",
+        "value": "5054"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "131.14"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "100s",
+        "value": "2"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "50s",
+        "value": "43"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "4s",
+        "value": "599"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "6s",
+        "value": "280"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "67"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "16"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "b",
+        "value": "383"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "224"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "wkts",
+        "value": "2"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "50s",
+        "value": "57"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "200s",
+        "value": "3"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "100s",
+        "value": "32"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "92.7"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "bf",
+        "value": "11852"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "49.27"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "hs",
+        "value": "264"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "10987"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "no",
+        "value": "36"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "259"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "267"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "6s",
+        "value": "88"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "4s",
+        "value": "473"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "50s",
+        "value": "18"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "200s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "100s",
+        "value": "12"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "57.07"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "bf",
+        "value": "7538"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "40.58"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "hs",
+        "value": "212"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "4302"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "no",
+        "value": "10"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "116"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "67"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbi",
+        "value": "1/26"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbm",
+        "value": "1/35"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "econ",
+        "value": "3.51"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "112.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "191.5"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "267"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "40"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "b",
+        "value": "610"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "533"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "wkts",
+        "value": "9"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbi",
+        "value": "2/27"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbm",
+        "value": "2/27"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "econ",
+        "value": "5.24"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "59.22"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "67.78"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "159"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "9"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "b",
+        "value": "68"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "113"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "wkts",
+        "value": "1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbi",
+        "value": "1/22"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbm",
+        "value": "1/22"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "econ",
+        "value": "9.97"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "113.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "68.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "257"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "32"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "b",
+        "value": "339"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "453"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "wkts",
+        "value": "15"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbi",
+        "value": "4/6"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbm",
+        "value": "4/6"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "econ",
+        "value": "8.02"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "30.2"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "22.6"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 67 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 116 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 4301 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " bf ",
+        "value": " 7538 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " hs ",
+        "value": " 212 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 40.58 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 57.06 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " no ",
+        "value": " 10 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 4s ",
+        "value": " 473 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 6s ",
+        "value": " 88 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 50 ",
+        "value": " 18 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 100 ",
+        "value": " 12 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 200 ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 274 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 266 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 11176 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " bf ",
+        "value": " 12048 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " hs ",
+        "value": " 264 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 48.59 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 92.77 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " no ",
+        "value": " 36 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 4s ",
+        "value": " 1045 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 6s ",
+        "value": " 344 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 50 ",
+        "value": " 58 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 100 ",
+        "value": " 32 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 200 ",
+        "value": " 3 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 159 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 151 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 4231 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " bf ",
+        "value": " 3003 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " hs ",
+        "value": " 121 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 31.34 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 140.90 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " no ",
+        "value": " 16 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 4s ",
+        "value": " 383 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 6s ",
+        "value": " 205 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 50 ",
+        "value": " 32 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 100 ",
+        "value": " 5 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 272 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 267 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 7046 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " bf ",
+        "value": " 5334 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " hs ",
+        "value": " 109 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 29.73 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 132.10 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " no ",
+        "value": " 30 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 4s ",
+        "value": " 640 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 6s ",
+        "value": " 302 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 50 ",
+        "value": " 47 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 100 ",
+        "value": " 2 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 67 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 16 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " b ",
+        "value": " 383 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 224 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " wkts ",
+        "value": " 2 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 112.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " econ ",
+        "value": " 3.51 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 191.5 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbi ",
+        "value": " 1/26 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbm ",
+        "value": " 1/35 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 274 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 40 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " b ",
+        "value": " 610 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 533 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " wkts ",
+        "value": " 9 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 59.22 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " econ ",
+        "value": " 5.24 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 67.78 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbi ",
+        "value": " 2/27 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbm ",
+        "value": " 2/27 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 159 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 9 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " b ",
+        "value": " 68 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 113 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " wkts ",
+        "value": " 1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 113.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " econ ",
+        "value": " 9.97 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 68.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbi ",
+        "value": " 1/22 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbm ",
+        "value": " 1/22 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 272 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 32 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " b ",
+        "value": " 339 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 453 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " wkts ",
+        "value": " 15 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 30.2 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " econ ",
+        "value": " 8.02 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 22.6 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbi ",
+        "value": " 4/6 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbm ",
+        "value": " 4/6 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 10w ",
+        "value": " 0 "
+      }
+    ]
+  },
+  "Sachin Tendulkar": {
+    "id": "64ab5424-779f-44ad-8135-21097f6eb83c",
+    "name": "Sachin Tendulkar",
+    "dateOfBirth": "1973-04-24T00:00:00",
+    "role": "Batsman",
+    "battingStyle": "Right Handed Bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "placeOfBirth": "Bombay (now Mumbai), Maharashtra",
+    "country": "India",
+    "playerImg": "https://h.cricapi.com/img/players/64ab5424-779f-44ad-8135-21097f6eb83c.jpg",
+    "stats": [
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "4s",
+        "value": "2016"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "6s",
+        "value": "195"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "no",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "10"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "hs",
+        "value": "10"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "10.0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "bf",
+        "value": "12"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "83.33"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "50s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "4s",
+        "value": "2"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "6s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "78"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "78"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "no",
+        "value": "9"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "2334"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "hs",
+        "value": "100"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "33.83"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "bf",
+        "value": "1948"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "119.82"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "100s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "50s",
+        "value": "13"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "4s",
+        "value": "295"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "6s",
+        "value": "29"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "200"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "145"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "b",
+        "value": "4240"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "2492"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "wkts",
+        "value": "46"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "50s",
+        "value": "96"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "200s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "100s",
+        "value": "49"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "86.24"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "bf",
+        "value": "21367"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "44.83"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "hs",
+        "value": "200"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "18426"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "no",
+        "value": "41"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "452"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "463"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "6s",
+        "value": "69"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "4s",
+        "value": "2058"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "50s",
+        "value": "68"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "200s",
+        "value": "6"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "100s",
+        "value": "51"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "54.08"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "bf",
+        "value": "29437"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "53.79"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "hs",
+        "value": "248"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "15921"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "no",
+        "value": "33"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "329"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "200"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbi",
+        "value": "3/10"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbm",
+        "value": "3/14"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "econ",
+        "value": "3.53"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "54.17"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "92.17"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "463"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "270"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "b",
+        "value": "8054"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "6850"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "wkts",
+        "value": "154"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbi",
+        "value": "5/32"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbm",
+        "value": "5/32"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "econ",
+        "value": "5.1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "44.48"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "52.3"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "5w",
+        "value": "2"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "b",
+        "value": "15"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "12"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "wkts",
+        "value": "1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbi",
+        "value": "1/12"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbm",
+        "value": "1/12"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "econ",
+        "value": "4.8"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "12.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "15.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "78"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "4"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "b",
+        "value": "36"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "58"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "wkts",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbi",
+        "value": "0/7"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbm",
+        "value": "0/7"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "econ",
+        "value": "9.67"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "0.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "0.0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 200 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 329 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 15921 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " bf ",
+        "value": " 29437 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " hs ",
+        "value": " 248 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 53.79 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 54.09 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " no ",
+        "value": " 33 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 4s ",
+        "value": " 2058 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 6s ",
+        "value": " 69 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 50 ",
+        "value": " 68 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 100 ",
+        "value": " 51 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 200 ",
+        "value": " 6 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 463 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 452 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 18426 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " bf ",
+        "value": " 21367 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " hs ",
+        "value": " 200 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 44.83 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 86.24 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " no ",
+        "value": " 41 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 4s ",
+        "value": " 2016 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 6s ",
+        "value": " 195 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 50 ",
+        "value": " 96 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 100 ",
+        "value": " 49 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 200 ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 10 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " bf ",
+        "value": " 12 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " hs ",
+        "value": " 10 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 10 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 83.34 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " no ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 4s ",
+        "value": " 2 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 6s ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 50 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 78 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 78 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 2334 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " bf ",
+        "value": " 1948 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " hs ",
+        "value": " 100 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 33.83 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 119.82 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " no ",
+        "value": " 9 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 4s ",
+        "value": " 295 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 6s ",
+        "value": " 29 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 50 ",
+        "value": " 13 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 100 ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 200 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 145 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " b ",
+        "value": " 4240 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 2492 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " wkts ",
+        "value": " 46 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 54.17 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " econ ",
+        "value": " 3.53 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 92.17 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbi ",
+        "value": " 3/10 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbm ",
+        "value": " 3/14 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 463 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 270 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " b ",
+        "value": " 8054 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 6850 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " wkts ",
+        "value": " 154 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 44.48 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " econ ",
+        "value": " 5.1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 52.3 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbi ",
+        "value": " 5/32 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbm ",
+        "value": " 5/32 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 5w ",
+        "value": " 2 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " b ",
+        "value": " 15 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 12 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " wkts ",
+        "value": " 1 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 12.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " econ ",
+        "value": " 4.8 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 15.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbi ",
+        "value": " 1/12 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbm ",
+        "value": " 1/12 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 78 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 4 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " b ",
+        "value": " 36 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 58 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " wkts ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " econ ",
+        "value": " 9.67 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbi ",
+        "value": " 0/7 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbm ",
+        "value": " 0/7 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 10w ",
+        "value": " 0 "
+      }
+    ]
+  },
+  "Jasprit Bumrah": {
+    "id": "6602d875-cf56-46a3-866c-de80aaa006bc",
+    "name": "Jasprit Bumrah",
+    "dateOfBirth": "1993-12-06T00:00:00",
+    "role": "Bowler",
+    "battingStyle": "Right Handed Bat",
+    "bowlingStyle": "Right-arm fast",
+    "placeOfBirth": "Ahmedabad",
+    "country": "India",
+    "playerImg": "https://h.cricapi.com/img/players/6602d875-cf56-46a3-866c-de80aaa006bc.jpg",
+    "stats": [
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "4s",
+        "value": "10"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "6s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "70"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "8"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "no",
+        "value": "5"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "8"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "hs",
+        "value": "7"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "2.67"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "bf",
+        "value": "14"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "57.14"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "50s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "4s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20i",
+        "stat": "6s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "133"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "30"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "no",
+        "value": "23"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "68"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "hs",
+        "value": "16"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "9.71"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "bf",
+        "value": "78"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "87.18"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "50s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "4s",
+        "value": "5"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "6s",
+        "value": "1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "45"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "86"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "b",
+        "value": "8630"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "3977"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "wkts",
+        "value": "205"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "50s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "57.23"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "bf",
+        "value": "159"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "7.58"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "hs",
+        "value": "16"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "91"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "no",
+        "value": "14"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "26"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "89"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "6s",
+        "value": "11"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "4s",
+        "value": "35"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "50s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "44.8"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "bf",
+        "value": "741"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "7.06"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "hs",
+        "value": "34"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "332"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "no",
+        "value": "22"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "69"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "45"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbi",
+        "value": "6/27"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbm",
+        "value": "9/86"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "econ",
+        "value": "2.77"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "19.4"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "42.1"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "5w",
+        "value": "13"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "89"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "88"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "b",
+        "value": "4580"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "3509"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "wkts",
+        "value": "149"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbi",
+        "value": "6/19"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbm",
+        "value": "6/19"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "econ",
+        "value": "4.6"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "23.55"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "30.74"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "5w",
+        "value": "2"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "m",
+        "value": "70"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "inn",
+        "value": "69"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "b",
+        "value": "1509"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "runs",
+        "value": "1579"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "wkts",
+        "value": "89"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbi",
+        "value": "3/7"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "bbm",
+        "value": "3/7"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "econ",
+        "value": "6.28"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "avg",
+        "value": "17.74"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "sr",
+        "value": "16.96"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20i",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "133"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "133"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "b",
+        "value": "3053"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "3716"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "wkts",
+        "value": "165"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbi",
+        "value": "5/10"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbm",
+        "value": "5/10"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "econ",
+        "value": "7.3"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "22.52"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "18.5"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "5w",
+        "value": "2"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 50 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 74 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 341 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " bf ",
+        "value": " 817 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " hs ",
+        "value": " 34 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 6.56 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 41.74 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " no ",
+        "value": " 22 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 4s ",
+        "value": " 37 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 6s ",
+        "value": " 11 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 50 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 89 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 26 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 91 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " bf ",
+        "value": " 159 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " hs ",
+        "value": " 16 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 7.58 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 57.24 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " no ",
+        "value": " 14 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 4s ",
+        "value": " 10 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 6s ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 50 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 75 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 8 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 8 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " bf ",
+        "value": " 14 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " hs ",
+        "value": " 7 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 2.67 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 57.15 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " no ",
+        "value": " 5 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 4s ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 6s ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 50 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 145 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 31 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 68 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " bf ",
+        "value": " 79 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " hs ",
+        "value": " 16 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 9.71 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 86.08 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " no ",
+        "value": " 24 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 4s ",
+        "value": " 5 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 6s ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 50 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 50 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 95 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " b ",
+        "value": " 9659 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 4483 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " wkts ",
+        "value": " 226 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 19.84 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " econ ",
+        "value": " 2.78 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 42.74 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbi ",
+        "value": " 6/27 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbm ",
+        "value": " 9/86 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 5w ",
+        "value": " 15 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 89 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 88 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " b ",
+        "value": " 4580 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 3509 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " wkts ",
+        "value": " 149 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 23.55 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " econ ",
+        "value": " 4.6 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 30.74 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbi ",
+        "value": " 6/19 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbm ",
+        "value": " 6/19 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 5w ",
+        "value": " 2 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 75 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 74 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " b ",
+        "value": " 1618 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 1714 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " wkts ",
+        "value": " 96 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 17.85 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " econ ",
+        "value": " 6.36 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 16.85 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbi ",
+        "value": " 3/7 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbm ",
+        "value": " 3/7 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 145 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 145 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " b ",
+        "value": " 3337 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 4032 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " wkts ",
+        "value": " 183 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 22.03 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " econ ",
+        "value": " 7.25 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 18.23 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbi ",
+        "value": " 5/10 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbm ",
+        "value": " 5/10 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 5w ",
+        "value": " 2 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 10w ",
+        "value": " 0 "
+      }
+    ]
+  },
+  "Sourav Ganguly": {
+    "id": "bbf6c9b2-5744-43d7-b1ec-ef7efa23508a",
+    "name": "Sourav Ganguly",
+    "dateOfBirth": "1972-07-08T00:00:00",
+    "role": "Batsman",
+    "battingStyle": "Left Handed Bat",
+    "bowlingStyle": "Right-arm medium",
+    "placeOfBirth": "Calcutta (now Kolkata), Bengal",
+    "country": "India",
+    "playerImg": "https://h.cricapi.com/img/players/bbf6c9b2-5744-43d7-b1ec-ef7efa23508a.jpg",
+    "stats": [
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "4s",
+        "value": "1122"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "6s",
+        "value": "190"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "59"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "56"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "no",
+        "value": "3"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "1349"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "hs",
+        "value": "91"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "25.45"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "bf",
+        "value": "1263"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "106.81"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "100s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "50s",
+        "value": "7"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "4s",
+        "value": "137"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": "6s",
+        "value": "42"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "113"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "99"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "b",
+        "value": "3117"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "1681"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "wkts",
+        "value": "32"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbi",
+        "value": "3/28"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "bbm",
+        "value": "3/37"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "econ",
+        "value": "3.24"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "52.53"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "97.41"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "311"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "171"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "b",
+        "value": "4561"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "3849"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "wkts",
+        "value": "100"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbi",
+        "value": "5/16"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "50s",
+        "value": "72"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "200s",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "100s",
+        "value": "22"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "73.71"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "bf",
+        "value": "15416"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "40.73"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "hs",
+        "value": "183"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "runs",
+        "value": "11363"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "no",
+        "value": "21"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "inn",
+        "value": "300"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": "m",
+        "value": "311"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "6s",
+        "value": "57"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "4s",
+        "value": "900"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "50s",
+        "value": "35"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "200s",
+        "value": "1"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "100s",
+        "value": "16"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "sr",
+        "value": "51.26"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "bf",
+        "value": "14070"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "avg",
+        "value": "42.18"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "hs",
+        "value": "239"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "runs",
+        "value": "7212"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "no",
+        "value": "17"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "inn",
+        "value": "188"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": "m",
+        "value": "113"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "bbm",
+        "value": "5/16"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "econ",
+        "value": "5.06"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "avg",
+        "value": "38.49"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "sr",
+        "value": "45.61"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "5w",
+        "value": "2"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "m",
+        "value": "59"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "inn",
+        "value": "20"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "b",
+        "value": "276"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "runs",
+        "value": "363"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "wkts",
+        "value": "10"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbi",
+        "value": "2/21"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "bbm",
+        "value": "2/21"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "econ",
+        "value": "7.89"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "avg",
+        "value": "36.3"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "sr",
+        "value": "27.6"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "5w",
+        "value": "0"
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": "10w",
+        "value": "0"
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 113 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 188 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 7212 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " bf ",
+        "value": " 14070 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " hs ",
+        "value": " 239 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 42.18 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 51.26 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " no ",
+        "value": " 17 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 4s ",
+        "value": " 900 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 6s ",
+        "value": " 57 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 50 ",
+        "value": " 35 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 100 ",
+        "value": " 16 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "test",
+        "stat": " 200 ",
+        "value": " 1 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 311 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 300 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 11363 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " bf ",
+        "value": " 15416 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " hs ",
+        "value": " 183 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 40.73 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 73.71 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " no ",
+        "value": " 21 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 4s ",
+        "value": " 1122 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 6s ",
+        "value": " 190 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 50 ",
+        "value": " 72 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 100 ",
+        "value": " 22 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "odi",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " bf ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " hs ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " no ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 4s ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 6s ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 50 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "t20",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 59 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 56 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 1349 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " bf ",
+        "value": " 1263 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " hs ",
+        "value": " 91 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 25.45 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 106.81 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " no ",
+        "value": " 3 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 4s ",
+        "value": " 137 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 6s ",
+        "value": " 42 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 50 ",
+        "value": " 7 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 100 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "batting",
+        "matchtype": "ipl",
+        "stat": " 200 ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " m ",
+        "value": " 113 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " inn ",
+        "value": " 99 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " b ",
+        "value": " 3117 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " runs ",
+        "value": " 1681 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " wkts ",
+        "value": " 32 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " avg ",
+        "value": " 52.53 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " econ ",
+        "value": " 3.24 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " sr ",
+        "value": " 97.41 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbi ",
+        "value": " 3/28 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " bbm ",
+        "value": " 3/37 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "test",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " m ",
+        "value": " 311 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " inn ",
+        "value": " 171 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " b ",
+        "value": " 4561 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " runs ",
+        "value": " 3849 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " wkts ",
+        "value": " 100 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " avg ",
+        "value": " 38.49 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " econ ",
+        "value": " 5.06 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " sr ",
+        "value": " 45.61 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbi ",
+        "value": " 5/16 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " bbm ",
+        "value": " 5/16 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 5w ",
+        "value": " 2 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "odi",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " m ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " inn ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " b ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " runs ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " wkts ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " avg ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " econ ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " sr ",
+        "value": " 0.0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbi ",
+        "value": " -/- "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " bbm ",
+        "value": " -/- "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "t20",
+        "stat": " 10w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " m ",
+        "value": " 59 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " inn ",
+        "value": " 20 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " b ",
+        "value": " 276 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " runs ",
+        "value": " 363 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " wkts ",
+        "value": " 10 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " avg ",
+        "value": " 36.3 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " econ ",
+        "value": " 7.89 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " sr ",
+        "value": " 27.6 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbi ",
+        "value": " 2/21 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " bbm ",
+        "value": " 2/21 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 5w ",
+        "value": " 0 "
+      },
+      {
+        "fn": "bowling",
+        "matchtype": "ipl",
+        "stat": " 10w ",
+        "value": " 0 "
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "4ffd7b6f-5f04-4045-b1ee-973c0ebfae7b",
+    "name": "England U19 vs India U19, Final, ICC Under 19 World Cup 2026",
+    "matchType": "odi",
+    "status": "India U19 won by 100 runs",
+    "venue": "Harare Sports Club, Harare",
+    "date": "2026-02-06",
+    "dateTimeGMT": "2026-02-06T07:30:00",
+    "teams": [
+      "England U19",
+      "India U19"
+    ],
+    "teamInfo": [
+      {
+        "name": "England U19",
+        "shortname": "ENG",
+        "img": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=48"
+      },
+      {
+        "name": "India U19",
+        "shortname": "IN19",
+        "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
+      }
+    ],
+    "score": [
+      {
+        "r": 411,
+        "w": 9,
+        "o": 50,
+        "inning": "india u19 Inning 1"
+      },
+      {
+        "r": 311,
+        "w": 10,
+        "o": 40.2,
+        "inning": "England U19,India U19 Inning 1"
+      }
+    ],
+    "series_id": "49595b4b-3f70-4be4-917a-ca3492bea793",
+    "fantasyEnabled": true,
+    "bbbEnabled": false,
+    "hasSquad": true,
+    "matchStarted": true,
+    "matchEnded": true
+  }
+]
